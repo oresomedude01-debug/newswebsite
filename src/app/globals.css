@@ -1,12 +1,8 @@
-@import "tw-animate-css";
-@import "shadcn/tailwind.css";
-@tailwind base;
-/* 
-  ---break---
-*/
+@import "tailwindcss";
+
+@plugin "tailwindcss-animate";
+
 @custom-variant dark (&:is(.dark *));
-@tailwind components;
-@tailwind utilities;
 
 /* 
   ChronoNews Professional UI System
@@ -28,7 +24,7 @@
   /* ✍️ Typography Tokens */
   --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
   --font-serif: 'Playfair Display', Georgia, serif; /* Editorial flair */
-
+  
   /* 📐 Spacing Tokens (8pt Grid) */
   --space-xs: 0.25rem; /* 4px */
   --space-s: 0.5rem;   /* 8px */
@@ -42,7 +38,7 @@
   --radius-s: 0.5rem;
   --radius-m: 1rem;
   --radius-full: 9999px;
-
+  
   /* ✨ Effects */
   --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
   --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
@@ -219,10 +215,6 @@ h3 { font-size: clamp(1.25rem, 3vw, 1.75rem); }
   animation: reveal 0.6s cubic-bezier(0.2, 1, 0.3, 1) forwards;
 }
 
-/* 
-  ---break---
-*/
-
 @theme inline {
   --font-heading: var(--font-sans);
   --font-sans: var(--font-sans);
@@ -266,10 +258,6 @@ h3 { font-size: clamp(1.25rem, 3vw, 1.75rem); }
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-/* 
-  ---break---
-*/
-
 .dark {
   --background: oklch(0.145 0 0);
   --foreground: oklch(0.985 0 0);
@@ -303,10 +291,6 @@ h3 { font-size: clamp(1.25rem, 3vw, 1.75rem); }
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
 }
-
-/* 
-  ---break---
-*/
 
 @layer base {
   * {
